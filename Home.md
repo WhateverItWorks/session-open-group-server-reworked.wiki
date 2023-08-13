@@ -1,0 +1,1 @@
+Session open groups servers (SOGS) are group chat servers that can host thousands of chat participants.
