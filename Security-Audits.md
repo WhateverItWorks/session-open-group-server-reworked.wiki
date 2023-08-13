@@ -1,5 +1,3 @@
-### Security Audits:
-
 - [Internet.nl](https://internet.nl/site/session.whateveritworks.org/2060148/)
 - [HSTS Preload](https://hstspreload.org/)
 - [SSL Labs](https://www.ssllabs.com/ssltest/analyze.html?d=session.whateveritworks.org)
